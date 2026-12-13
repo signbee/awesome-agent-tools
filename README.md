@@ -43,6 +43,7 @@ Tools that enable AI agents to draft, send, verify, and execute legally binding 
 Agent-native communication channels across email inboxes, transactional messaging, WhatsApp, and ultra-low-latency voice AI.
 
 - **[AgentMail](https://agentmail.to)** — Dedicated email inboxes and API designed specifically for AI agents to send, receive, thread, and parse emails autonomously.
+- **[FairValid MCP](https://fairvalid.com/help/mcp)** — Hosted Streamable HTTP tools for verifying supplied email addresses or bulk lists and finding business contacts; FairValid account required, 300 shared free credits monthly with paid additional usage.
 - **[Resend MCP](https://github.com/resend/mcp-send-email)** — Official Resend MCP server enabling Claude, Cursor, and AI agents to compose and send transactional HTML/Markdown emails directly.
 - **[Postmark MCP](https://github.com/ActiveCampaign/postmark-mcp)** — Official MCP server for transactional email delivery, template rendering, and delivery analytics via Postmark.
 - **[Twilio MCP](https://github.com/twilio-labs/mcp)** — Send SMS, WhatsApp messages, and trigger programmable voice calls via Twilio's Model Context Protocol server.
