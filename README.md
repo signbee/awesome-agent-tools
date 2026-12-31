@@ -145,6 +145,7 @@ Workspace integrations connecting AI agents to customer records, calendars, issu
 - **[Airtable MCP (`airtable-mcp-server`)](https://github.com/domdomegg/airtable-mcp-server)** — Read and write records, inspect table schemas, and automate operations across Airtable bases.
 - **[Obsidian MCP (`mcp-obsidian`)](https://github.com/MarkusPfundstein/mcp-obsidian)** — Connect Claude and Cursor directly to a local Obsidian Second Brain vault for instant markdown note retrieval and updates.
 - **[Sentry MCP (`@sentry/mcp-server`)](https://github.com/getsentry/sentry-mcp)** — Official Sentry MCP server allowing coding agents to inspect production stack traces, issue frequency, and release regressions.
+- **[Leadsets MCP](https://github.com/leadsets/leadsets-mcp)** — Hosted remote MCP server for searching and enriching B2B people and company data and verifying work emails.
 
 ---
 
